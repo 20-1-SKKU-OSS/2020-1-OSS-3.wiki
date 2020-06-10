@@ -6,5 +6,4 @@
 
 4.  [유라이크코리아 iOS 개발자](https://www.wanted.co.kr/wd/29602?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic)
 
-5.  [(주)티앤디소프트 정보보호 컨설턴트 모집]
-(http://www.saramin.co.kr/zf_user/jobs/view?rec_idx=38237045&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic)
+5.  [(주)티앤디소프트 정보보호 컨설턴트 모집](http://www.saramin.co.kr/zf_user/jobs/view?rec_idx=38237045&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic)
