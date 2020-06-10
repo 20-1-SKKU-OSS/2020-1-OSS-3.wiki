@@ -1,7 +1,7 @@
 ## About Project
 
-* [About Team]
-* [Introduction]
+* [[About Team]]
+* [[Introduction]]
 * [[Activity Schedule]]
 
 ## Contribution
