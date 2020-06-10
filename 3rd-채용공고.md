@@ -1,4 +1,4 @@
-1.  [[AI검색플랫폼] 서버, 머신러닝 개발자-카카오엔터프라이즈](.https://kakaoenterprise.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=17209)
+1.  [[AI검색플랫폼] 서버, 머신러닝 개발자-카카오엔터프라이즈](https://kakaoenterprise.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=17209)
 
 2.  [포털개발팀 웹 프론트엔드 프로그래머-넷마블컴퍼니 잼팟](https://programmers.co.kr/job_positions/1484)
 
